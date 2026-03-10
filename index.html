@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prime Guincho & Auto Socorro</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <!-- Font Awesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Swiper JS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-left">
+        <a href="mailto:crffernandoribeiro@gmail.com"><i class="fa-regular fa-envelope"></i>
+          crffernandoribeiro@gmail.com</a>
+        <a href="tel:45999742822"><i class="fa-solid fa-mobile-screen"></i> (45) 99974-2822</a>
+      </div>
+      <div class="top-bar-right">
+        <div class="social-icons">
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+        <div class="language-selector">
+          <span>Cascavel - PR</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navigation -->
+  <header class="header">
+    <div class="container header-inner">
+      <div class="logo">
+        <img src="/images/Logo.png" alt="PRIME GUINCHO Logo" class="logo-img">
+        <h1 class="logo-text">PRIME GUINCHO</h1>
+      </div>
+      <button class="mobile-menu-btn" id="mobileMenuBtn">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#diferenciais">Diferenciais</a></li>
+          <li><a href="#sobre">Sobre Nós</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="swiper hero-slider">
+      <div class="swiper-wrapper">
+
+        <!-- Slide 1 -->
+        <div class="swiper-slide hero-slide" style="background-image: url('/images/apoio_acidentes.png');">
+          <div class="hero-overlay"></div>
+          <div class="container hero-content">
+            <div class="hero-text">
+              <h1 class="hero-title">Remoção de Veículos com <span class="highlight-red">Segurança Total</span></h1>
+              <p class="hero-subtitle">Retirada de veículos de áreas de risco, garagens subterrâneas ou após acidentes —
+                com rapidez e total cuidado.</p>
+
+              <div class="hero-features">
+                <span><i class="fa-solid fa-bolt"></i> Atendimento ágil</span>
+                <span class="dot-separator">•</span>
+                <span><i class="fa-solid fa-truck-ramp-box"></i> Equipamentos modernos</span>
+                <span class="dot-separator">•</span>
+                <span><i class="fa-solid fa-user-shield"></i> Profissionais experientes</span>
+              </div>
+
+              <div class="hero-buttons">
+                <a href="tel:45999742822" class="btn btn-primary btn-glow btn-main cta-action">
+                  <i class="fa-solid fa-phone"></i> Ligar Agora
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="swiper-slide hero-slide" style="background-image: url('/images/apoio_acidentes.png');">
+          <div class="hero-overlay"></div>
+          <div class="container hero-content">
+            <div class="hero-text">
+              <h1 class="hero-title">Socorro Mecânico Onde <span class="highlight-red">Você Estiver</span></h1>
+              <p class="hero-subtitle">Troca de pneu, recarga de bateria ou pane seca. Resolvemos no local para você
+                seguir viagem.</p>
+
+              <div class="hero-features">
+                <span><i class="fa-solid fa-stopwatch"></i> Atendimento rápido</span>
+                <span class="dot-separator">•</span>
+                <span><i class="fa-solid fa-file-signature"></i> Sem burocracia</span>
+                <span class="dot-separator">•</span>
+                <span><i class="fa-solid fa-check-double"></i> Solução imediata</span>
+              </div>
+
+              <div class="hero-buttons">
+                <a href="tel:45999742822" class="btn btn-primary btn-glow btn-main cta-action">
+                  <i class="fa-solid fa-phone"></i> Ligar Agora
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="swiper-slide hero-slide" style="background-image: url('/images/transporte_veiculos.png');">
+          <div class="hero-overlay"></div>
+          <div class="container hero-content">
+            <div class="hero-text">
+              <h1 class="hero-title">Transporte Seguro para <span class="highlight-red">Seu Veículo</span></h1>
+              <p class="hero-subtitle">Levamos seu carro para oficinas, concessionárias ou outra cidade com total
+                cuidado e agilidade.</p>
+
+              <div class="hero-features">
+                <span><i class="fa-solid fa-map-location-dot"></i> Transporte local e intermunicipal</span>
+                <span class="dot-separator">•</span>
+                <span><i class="fa-solid fa-shield-halved"></i> Segurança garantida</span>
+              </div>
+
+              <div class="hero-buttons">
+                <a href="tel:45999742822" class="btn btn-primary btn-glow btn-main cta-action">
+                  <i class="fa-solid fa-phone"></i> Ligar Agora
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Trust Indicators below the slides (absolute positioned inside hero) -->
+      <div class="hero-trust-indicators">
+        <div class="container">
+          <div class="trust-bar">
+            <span>⭐ Atendimento 24h</span>
+            <span class="divider">|</span>
+            <span>📍 Atendimento Regional</span>
+            <span class="divider">|</span>
+            <span>🚛 Frota Própria</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- Services Section -->
+  <section class="services section-padding" id="servicos">
+    <div class="container">
+      <div class="section-title text-center">
+        <h2 class="services-main-title">Nossos Serviços</h2>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-image">
+            <img src="/images/guincho_leve_pesado.png" alt="Guincho leve e pesado">
+          </div>
+          <div class="service-content">
+            <h3>Guincho leve e pesado</h3>
+            <p>Transporte seguro para carros de passeio, caminhonetes, utilitários e veículos de grande porte.</p>
+            <a href="https://wa.me/5545999742822" class="read-more">Solicitar Serviço <i
+                class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-image">
+            <img src="/images/remocao_veiculos.png" alt="Remoção de veículos">
+          </div>
+          <div class="service-content">
+            <h3>Remoção de veículos</h3>
+            <p>Retirada de veículos de áreas de risco, garagens subterrâneas ou após acidentes com total segurança.</p>
+            <a href="https://wa.me/5545999742822" class="read-more">Solicitar Serviço <i
+                class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-image">
+            <img src="/images/socorro_mecanico_premium.png" alt="Socorro mecânico emergencial">
+          </div>
+          <div class="service-content">
+            <h3>Socorro mecânico</h3>
+            <p>Auxílio no local para problemas como troca de pneu, recarga de bateria e pane seca.</p>
+            <a href="https://wa.me/5545999742822" class="read-more">Solicitar Serviço <i
+                class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-image">
+            <img src="/images/transporte_veiculos.png" alt="Transporte de veículos">
+          </div>
+          <div class="service-content">
+            <h3>Transporte de veículos</h3>
+            <p>Levamos seu veículo para oficinas, concessionárias ou outra cidade com agilidade e cuidado.</p>
+            <a href="https://wa.me/5545999742822" class="read-more">Solicitar Serviço <i
+                class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-image">
+            <img src="/images/guincho_para_motos.png" alt="Guincho para motos">
+          </div>
+          <div class="service-content">
+            <h3>Guincho para motos</h3>
+            <p>Equipamento adequado para transportar todos os tipos de motocicletas sem causar danos.</p>
+            <a href="https://wa.me/5545999742822" class="read-more">Solicitar Serviço <i
+                class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-image">
+            <img src="/images/apoio_acidentes.png" alt="Apoio em acidentes">
+          </div>
+          <div class="service-content">
+            <h3>Apoio em acidentes</h3>
+            <p>Equipe preparada para o resgate do seu veículo e suporte inicial no local do ocorrido.</p>
+            <a href="https://wa.me/5545999742822" class="read-more">Solicitar Serviço <i
+                class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Elaborate Why Choose Us Section -->
+  <section class="why-choose" id="diferenciais">
+    <div class="container why-choose-inner">
+      <div class="why-choose-content">
+        <h2 class="why-title">Por que a <span>PRIME GUINCHO</span> é a sua melhor escolha?</h2>
+        <p class="why-desc">Mais do que um simples guincho, somos o seu apoio de confiança em qualquer estrada.
+          Combinamos agilidade, tecnologia e uma equipe altamente treinada para garantir sua tranquilidade.</p>
+
+        <div class="why-stats">
+          <div class="stat-item">
+            <span class="stat-number">24/7</span>
+            <span class="stat-text">Disponibilidade Total</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">100%</span>
+            <span class="stat-text">Segurança Garantida</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="why-choose-grid">
+        <div class="why-card">
+          <div class="why-icon-container">
+            <i class="fa-solid fa-gauge-high"></i>
+          </div>
+          <div class="why-card-text">
+            <h4>Atendimento rápido</h4>
+            <p>Nossa equipe estratégica garante a chegada em tempo recorde onde você estiver.</p>
+          </div>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon-container">
+            <i class="fa-solid fa-shield-halved"></i>
+          </div>
+          <div class="why-card-text">
+            <h4>Pura Transparência</h4>
+            <p>Sem letras miúdas. Orçamentos diretos e honestidade em cada etapa do serviço.</p>
+          </div>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon-container">
+            <i class="fa-solid fa-users-gear"></i>
+          </div>
+          <div class="why-card-text">
+            <h4>Mestres do Socorro</h4>
+            <p>Profissionais com anos de experiência prontos para qualquer desafio mecânico.</p>
+          </div>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon-container">
+            <i class="fa-solid fa-location-dot"></i>
+          </div>
+          <div class="why-card-text">
+            <h4>Presença Regional</h4>
+            <p>Dominamos Cascavel e toda a região, conhecendo cada atalho para chegar mais rápido.</p>
+          </div>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon-container">
+            <i class="fa-solid fa-hand-holding-dollar"></i>
+          </div>
+          <div class="why-card-text">
+            <h4>Custo-Benefício</h4>
+            <p>Serviço de alta qualidade com um preço que respeita o seu bolso.</p>
+          </div>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon-container">
+            <i class="fa-solid fa-headset"></i>
+          </div>
+          <div class="why-card-text">
+            <h4>Suporte Ininterrupto</h4>
+            <p>Dia ou noite, sol ou chuva, basta uma ligação e nós estaremos a caminho.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Social Proof Section (Testimonials Slider) -->
+  <section class="social-proof section-padding" id="depoimentos">
+    <div class="container">
+      <div class="section-title text-center">
+        <span class="subtitle">— DEPOIMENTOS —</span>
+        <h2>O que nossos <span>clientes</span> dizem</h2>
+      </div>
+
+      <div class="slider-wrapper">
+        <div class="swiper testimonials-slider">
+          <div class="swiper-wrapper">
+            <!-- Testimonial 1 -->
+            <div class="swiper-slide">
+              <div class="review-card">
+                <div class="quote-icon"><i class="fa-solid fa-quote-right"></i></div>
+                <div class="stars">
+                  <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="review-text">"Chegaram muito rápido e resolveram meu problema na hora. Atendimento excelente e
+                  preço muito justo. Recomendo a todos!"</p>
+                <div class="client-info">
+                  <div class="client-photo">
+                    <img
+                      src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=200&auto=format&fit=crop"
+                      alt="Foto do Cliente">
+                  </div>
+                  <div class="client-detail">
+                    <h5>Ricardo Oliveira</h5>
+                    <span>Motorista Particular</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Testimonial 2 -->
+            <div class="swiper-slide">
+              <div class="review-card">
+                <div class="quote-icon"><i class="fa-solid fa-quote-right"></i></div>
+                <div class="stars">
+                  <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="review-text">"Sempre que preciso de guincho em Cascavel ligo para eles. Equipe de confiança,
+                  cuidadosos com o carro e super educados."</p>
+                <div class="client-info">
+                  <div class="client-photo">
+                    <img
+                      src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=200&auto=format&fit=crop"
+                      alt="Foto da Cliente">
+                  </div>
+                  <div class="client-detail">
+                    <h5>Juliana Santos</h5>
+                    <span>Empresária</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Testimonial 3 -->
+            <div class="swiper-slide">
+              <div class="review-card">
+                <div class="quote-icon"><i class="fa-solid fa-quote-right"></i></div>
+                <div class="stars">
+                  <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="review-text">"Tive uma pane seca no meio da noite e o atendimento foi impecável. Chegaram em
+                  20
+                  minutos. Nota 10!"</p>
+                <div class="client-info">
+                  <div class="client-photo">
+                    <img
+                      src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=200&auto=format&fit=crop"
+                      alt="Foto do Cliente">
+                  </div>
+                  <div class="client-detail">
+                    <h5>Marcos Vinícius</h5>
+                    <span>Vendedor</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Add Pagination -->
+          <div class="swiper-pagination"></div>
+        </div>
+        <!-- Add Navigation outside swiper div -->
+        <div class="slider-nav">
+          <div class="swiper-button-prev"></div>
+          <div class="swiper-button-next"></div>
+        </div>
+      </div>
+
+      <div class="text-center" style="margin-top: 60px;">
+        <a href="#" class="btn btn-outline">
+          <i class="fa-brands fa-google"></i> Ver avaliações no Google
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Us Section -->
+  <section class="about section-padding" id="sobre">
+    <div class="container">
+      <div class="about-content">
+        <div class="about-text">
+          <span class="subtitle">— Sobre a Empresa —</span>
+          <h2>A sua melhor escolha em <span>Socorro Automotivo</span></h2>
+          <p>Desde a nossa fundação, trabalhamos com um compromisso claro: oferecer serviços de alta qualidade com
+            rapidez e transparência.</p>
+          <p>Nossa equipe é treinada para atender cada cliente com atenção, garantindo um serviço eficiente e seguro.
+          </p>
+          <p>Acreditamos que confiança se constrói com honestidade, pontualidade e excelência — e é isso que entregamos
+            em cada atendimento.</p>
+
+          <div class="about-stats" style="margin-top: 30px;">
+            <div class="stat-item">
+              <i class="fa-solid fa-clock base-icon" style="margin-bottom: 0;"></i>
+              <div>
+                <h5>Atendimento 24h</h5>
+                <p style="font-size: 0.9rem; margin-bottom: 0;">Sempre disponíveis</p>
+              </div>
+            </div>
+            <div class="stat-item">
+              <i class="fa-solid fa-gauge-high base-icon" style="margin-bottom: 0;"></i>
+              <div>
+                <h5>Chegada Rápida</h5>
+                <p style="font-size: 0.9rem; margin-bottom: 0;">Agilidade garantida</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-image">
+          <img src="/images/Socorro Automotivo.webp" alt="Socorro Automotivo Prime">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Enhanced Service Area Section -->
+  <section class="service-area section-padding" id="area-atendimento">
+    <div class="container service-area-inner">
+      <div class="service-area-content">
+        <h2 class="area-title">Atendimento em Cascavel e Região</h2>
+        <p class="area-subtitle">Cobertura completa em perímetros urbanos e rodovias. Onde você estiver, a PRIME chega
+          até você.</p>
+
+        <!-- Arrival Times -->
+        <div class="arrival-times">
+          <div class="arrival-card">
+            <span class="arrival-label">📍 Cascavel</span>
+            <span class="arrival-value">20 - 40 min</span>
+          </div>
+          <div class="arrival-card">
+            <span class="arrival-label">🚛 Região</span>
+            <span class="arrival-value">Atendimento Prioritário</span>
+          </div>
+        </div>
+
+        <!-- SEO Chips (Cities & Highways) -->
+        <div class="seo-chips-container">
+          <p class="chips-title">Principais localidades atendidas:</p>
+          <div class="chips-grid">
+            <span class="chip">Toledo</span>
+            <span class="chip">Corbélia</span>
+            <span class="chip">Santa Tereza do Oeste</span>
+            <span class="chip">Marechal C. Rondon</span>
+            <span class="chip">BR-277</span>
+            <span class="chip">BR-467</span>
+            <span class="chip">PR-180</span>
+          </div>
+        </div>
+
+        <!-- Location CTA -->
+        <div class="location-cta-box">
+          <a href="https://wa.me/5545999742822?text=Olá%20Prime,%20estou%20precisando%20de%20socorro%20e%20vou%20enviar%20minha%20localização."
+            class="btn btn-whatsapp btn-large btn-location">
+            <i class="fa-solid fa-location-arrow"></i> Enviar minha localização agora
+          </a>
+          <p class="cta-hint">Clique para agilizar o atendimento via WhatsApp</p>
+        </div>
+      </div>
+
+      <div class="service-area-map">
+        <!-- Embedded Google Map centered on Cascavel -->
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d115663.03714652277!2d-53.51347644999999!3d-24.96700685!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94f3d41be2976b91%3A0xc3f7a63d91ca4334!2sCascavel%2C%20PR!5e0!3m2!1spt-BR!2sbr!4v1709736000000!5m2!1spt-BR!2sbr"
+          width="100%" height="450"
+          style="border:0; border-radius: 12px; filter: invert(90%) hue-rotate(180deg) brightness(95%) contrast(90%);"
+          allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <section class="final-cta section-padding" id="contato-final">
+    <div class="container">
+      <h2 class="final-cta-title">Precisa de ajuda agora?</h2>
+      <p class="final-cta-desc">Não fique parado na estrada. Nossa equipe está pronta para te atender a qualquer
+        momento.</p>
+
+      <div class="final-cta-buttons">
+        <a href="tel:45999742822" class="btn btn-cta-primary">
+          <i class="fa-solid fa-phone"></i> Ligue agora: (45) 99974-2822
+        </a>
+        <a href="https://wa.me/5545999742822" class="btn btn-cta-secondary">
+          <i class="fa-brands fa-whatsapp"></i> Chamar no WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Footer -->
+  <footer class="footer" id="contato">
+    <div class="footer-top section-padding">
+      <div class="container">
+        <div class="footer-grid">
+          <!-- Column 1: Info -->
+          <div class="footer-col">
+            <h3 style="color: var(--white); margin-bottom: 20px; font-size: 1.5rem;"><i
+                class="fa-solid fa-truck-fast"></i> PRIME GUINCHO</h3>
+            <p style="color: #BBBBBB; margin-bottom: 20px;">Guincho 24h em Cascavel e região. Atendimento rápido, seguro
+              e confiável.</p>
+            <div class="social-icons" style="font-size: 1.2rem;">
+              <a href="#" style="color: var(--white);"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="#" style="color: var(--white);"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+          </div>
+
+          <!-- Column 2: Links -->
+          <div class="footer-col">
+            <h4 style="color: var(--white); margin-bottom: 20px; font-size: 1.2rem;">Menu Rápido</h4>
+            <ul class="footer-links">
+              <li><a href="#home">Home</a></li>
+              <li><a href="#servicos">Serviços</a></li>
+              <li><a href="#diferenciais">Diferenciais</a></li>
+              <li><a href="#sobre">Sobre Nós</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 3: Contact Info -->
+          <div class="footer-col">
+            <h4 style="color: var(--white); margin-bottom: 20px; font-size: 1.2rem;">Contato</h4>
+            <ul class="footer-contact">
+              <li><i class="fa-solid fa-location-dot" style="color: var(--primary-color);"></i> R. José Carlos Muffato,
+                429 - Universitário, Cascavel - PR</li>
+              <li><i class="fa-regular fa-envelope" style="color: var(--primary-color);"></i> <a
+                  href="mailto:crffernandoribeiro@gmail.com">crffernandoribeiro@gmail.com</a></li>
+              <li><i class="fa-solid fa-phone" style="color: var(--primary-color);"></i> <a href="tel:45999742822">(45)
+                  99974-2822</a></li>
+            </ul>
+            <div class="footer-map-btn">
+              <a href="https://maps.google.com/?q=R.+José+Carlos+Muffato,+429+-+Universitário,+Cascavel+-+PR"
+                target="_blank" class="btn btn-outline btn-small">
+                <i class="fa-solid fa-map"></i> Abrir no Maps
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container text-center">
+        <p style="color: #888888; font-size: 0.9rem; margin: 0;">&copy; 2024 PRIME GUINCHO & AUTO SOCORRO. Todos os
+          direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/5545999742822" class="whatsapp-float" target="_blank" aria-label="Falar no WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <div id="app"></div>
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script type="module" src="/main.js"></script>
+</body>
+
+</html>
